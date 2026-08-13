@@ -23,7 +23,7 @@ mais abaixo, inclusive no que ela tem de desconfortável.
 ## 1. Quem é o responsável
 
 **Controlador dos dados:** Juan Salles
-**Contato:** juansalles.eeng@gmail.com
+**Contato:** contato@nuncafalta.com.br
 
 Este aplicativo é feito por uma pessoa, não por uma empresa com equipe de dados. Isso não
 reduz suas obrigações nem os seus direitos — só explica por que o contato é um e-mail e não
